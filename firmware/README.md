@@ -1,5 +1,14 @@
 # F1 firmware
 
+> [!WARNING]
+> **Experimental and unsupported**
+>
+> This independent project is not endorsed or supported by Native Instruments. **Installing custom firmware may damage or permanently disable (brick) your Kontrol F1.** Firmware installation and rollback remain experimental. Reliable backup and recovery, including restoration to stock firmware, are not proven. Proceed at your own risk.
+>
+> You can explore the apps without installing firmware. A stock F1 needs separate hardware preparation for direct class-compliant iPad use. Do not modify a controller you cannot afford to lose or rely on for a show.
+>
+> Read the [known firmware risks and recovery status](#installation-and-recovery-status) before modifying your device.
+
 The public artifact is an IPS patch against the original Kontrol F1 v11 upgrade payload. The included Python tool reconstructs the exact two-way USB-MIDI/RGB image that ran on hardware. Supply your own stock payload or the Mac Device Updater executable that contains it. The tool checks both hashes and creates a new file on disk.
 
 ```sh
