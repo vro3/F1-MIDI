@@ -1,5 +1,14 @@
 # Kontrol F1 MIDI
 
+> [!WARNING]
+> **Experimental and unsupported**
+>
+> This independent project is not endorsed or supported by Native Instruments. **Installing custom firmware may damage or permanently disable (brick) your Kontrol F1.** Firmware installation and rollback remain experimental. Reliable backup and recovery, including restoration to stock firmware, are not proven. Proceed at your own risk.
+>
+> You can explore the apps without installing firmware. A stock F1 needs separate hardware preparation for direct class-compliant iPad use. Do not modify a controller you cannot afford to lose or rely on for a show.
+>
+> Read the [known firmware risks and recovery status](firmware/README.md#installation-and-recovery-status) before modifying your device.
+
 Use a Traktor Kontrol F1 as a USB MIDI controller on an iPad, edit its mappings on the host, or send its controls over a local network. This independent project includes two native apps, an experimental firmware patch, and a Bitfocus Companion starter configuration.
 
 | Choose | When you want to |
